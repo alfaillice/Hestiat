@@ -10,7 +10,7 @@ const p = (tienda as any).productos[id];
 {p && (
   <article class={`producto${compacto ? " producto-compacto" : ""}`}>
     {p.imagen && (
-      <img class="producto-img" src={p.imagen} alt={p.titulo} width="800" height="800" loading="lazy" />
+      <img class="producto-img" src={p.imagen} alt={p.titulo} width="800" height="800" />
     )}
     <div class="producto-body">
       <h3>{p.titulo}</h3>

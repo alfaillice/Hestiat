@@ -75,18 +75,91 @@
       "titulo": "Portafusibles ANL Atornillable con Fusible para Coche",
       "url": "https://shop.hestiat.com/products/portafusibles-anl-atornillable-con-fusible-para-coche",
       "imagen": null
+    },
+    "panel-plegable-impermeable": {
+      "titulo": "Panel Solar Portátil Plegable e Impermeable para Camping y Caravanas",
+      "url": "https://shop.hestiat.com/products/panel-solar-portatil-plegable-e-impermeable-para-camping-y-caravanas",
+      "imagen": "/img/tienda/panel-plegable-impermeable.jpg"
+    },
+    "panel-hpbc": {
+      "titulo": "Panel Solar Portátil y Flexible HPBC para Camping y Autocaravana",
+      "url": "https://shop.hestiat.com/products/panel-solar-portatil-y-flexible-hpbc-para-camping-y-autocaravana",
+      "imagen": "/img/tienda/panel-hpbc.jpg"
+    },
+    "bateria-bt-100ah": {
+      "titulo": "Batería de Litio LiFePO4 12V 100Ah con Bluetooth para RV",
+      "url": "https://shop.hestiat.com/products/bateria-de-litio-lifepo4-12v-100ah-con-bluetooth-para-rv",
+      "imagen": "/img/tienda/bateria-bt-100ah.jpg"
+    },
+    "bateria-bt-bms100": {
+      "titulo": "Batería LiFePO4 12.8V 100Ah con Bluetooth BMS 100A",
+      "url": "https://shop.hestiat.com/products/bateria-lifepo4-12-8v-100ah-con-bluetooth-bms-100a",
+      "imagen": "/img/tienda/bateria-bt-bms100.jpg"
+    },
+    "bolsa-ducha": {
+      "titulo": "Bolsa de Ducha Solar Portátil de 20L para Camping",
+      "url": "https://shop.hestiat.com/products/bolsa-de-ducha-solar-portatil-de-20l-para-camping",
+      "imagen": "/img/tienda/bolsa-ducha.jpg"
+    },
+    "inversor-wifi-6000": {
+      "titulo": "Inversor Solar Fase Dividida 6000W 48V Onda Senoidal Pura con WiFi",
+      "url": "https://shop.hestiat.com/products/inversor-solar-fase-dividida-6000w-48v-onda-senoidal-pura-con-wifi",
+      "imagen": "/img/tienda/inversor-wifi-6000.jpg"
+    },
+    "mppt-bt-usb": {
+      "titulo": "Controlador de Carga Solar MPPT 12V 24V con Bluetooth Doble USB",
+      "url": "https://shop.hestiat.com/products/controlador-de-carga-solar-mppt-12v-24v-con-bluetooth-doble-usb",
+      "imagen": "/img/tienda/mppt-bt-usb.jpg"
+    },
+    "regulador-bt-60v": {
+      "titulo": "Regulador de Carga Solar MPPT 12V a 60V con LCD y Bluetooth",
+      "url": "https://shop.hestiat.com/products/regulador-de-carga-solar-mppt-12v-24v-36v-48v-60v-con-lcd-y-bluetooth",
+      "imagen": "/img/tienda/regulador-bt-60v.jpg"
+    },
+    "wyze-cam": {
+      "titulo": "Cámara Wi-Fi Inteligente 2K para Interior y Exterior",
+      "url": "https://shop.hestiat.com/products/wyze-cam-v4-2k-hd-wi-fi-smart-home-security-camera-indoor-outdoor-use-pet-baby-monitor-motion-activated-spotlight-siren",
+      "imagen": "/img/tienda/wyze-cam.jpg"
+    },
+    "icsee": {
+      "titulo": "Mini Cámara Wi-Fi con Visión Nocturna y Audio Bidireccional",
+      "url": "https://shop.hestiat.com/products/icsee-mini-wifi-camera-3mp-5mp-color-night-vision-two-way-audio-auto-tracking-indoor-use-baby-monitor-wireless-security-camera",
+      "imagen": "/img/tienda/icsee.jpg"
+    },
+    "tira-led-bt": {
+      "titulo": "Tira de Luces LED RGB Bluetooth ME-0152 15m",
+      "url": "https://shop.hestiat.com/products/tira-de-luces-led-rgb-bluetooth-me-0152-15m",
+      "imagen": "/img/tienda/tira-led-bt.jpg"
+    },
+    "calefactor-electrico": {
+      "titulo": "Calefactor Eléctrico Portátil para Hogar",
+      "url": "https://shop.hestiat.com/products/calefactor-electrico-portatil-para-hogar",
+      "imagen": null
+    },
+    "aire-portatil": {
+      "titulo": "Aire Acondicionado Portátil NNETM",
+      "url": "https://shop.hestiat.com/products/aire-acondicionado-portatil-nnetm",
+      "imagen": null
+    },
+    "enfriador-aire": {
+      "titulo": "Enfriador de Aire Portátil con Humidificador",
+      "url": "https://shop.hestiat.com/products/enfriador-de-aire-portatil-con-humidificador",
+      "imagen": null
     }
   },
   "sistemas": {
     "12v": {
       "panel": [
+        "panel-pv",
         "panel-18v",
-        "panel-pv"
+        "panel-hpbc",
+        "panel-plegable-impermeable"
       ],
       "mppt": [
         "regulador-12-24"
       ],
       "bateria": [
+        "bateria-bt-bms100",
         "bateria-100ah-12v"
       ],
       "inversor": [
@@ -108,6 +181,7 @@
         "regulador-12-24"
       ],
       "bateria": [
+        "bateria-bt-bms100",
         "bateria-100ah-12v"
       ],
       "inversor": [

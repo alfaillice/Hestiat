@@ -1,0 +1,55 @@
+---
+import Base from "../../layouts/Base.astro";
+import Producto from "../../components/Producto.astro";
+import secciones from "../../data/secciones.json";
+import tienda from "../../data/tienda.json";
+
+export function getStaticPaths() {
+  return secciones.map((s) => ({ params: { slug: s.slug }, props: { seccion: s } }));
+}
+
+const { seccion } = Astro.props as { seccion: (typeof secciones)[number] };
+const productos = seccion.productos.filter((id) => (tienda as any).productos[id]);
+const otras = secciones.filter((s) => s.slug !== seccion.slug);
+---
+<Base title={`${seccion.titulo} · energía solar`} description={seccion.intro}>
+  <article class="sec">
+    <div class="wrap articulo">
+      <p class="m"><a href="/soluciones">Soluciones</a></p>
+      <h1>{seccion.titulo}</h1>
+      <p class="entradilla">{seccion.intro}</p>
+
+      {seccion.parrafos.map((p) => (<p>{p}</p>))}
+
+      {productos.length > 0 && (
+        <>
+          <h2>Artículos de la tienda</h2>
+          <ul class="material-grid">
+            {productos.map((id) => (<li><Producto id={id} /></li>))}
+          </ul>
+        </>
+      )}
+
+      {seccion.enlaces.length > 0 && (
+        <>
+          <h2>Para seguir</h2>
+          <ul class="enlaces-errores">
+            {seccion.enlaces.map((e) => (<li><a href={e.href}>{e.texto}</a></li>))}
+          </ul>
+        </>
+      )}
+
+      <h2>Otras soluciones</h2>
+      <ul class="enlaces-errores">
+        {otras.map((s) => (<li><a href={`/soluciones/${s.slug}`}>{s.titulo}</a></li>))}
+      </ul>
+
+      <p class="aviso-nota">Orientativo. El dimensionamiento final, la legalización y las protecciones los confirma un instalador autorizado.</p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .enlaces-errores { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
+  .enlaces-errores a { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+</style>

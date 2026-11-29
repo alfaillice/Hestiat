@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "paneles-solares",
+    "titulo": "Paneles solares",
+    "intro": "El panel es la parte de la instalación que convierte la luz en electricidad. Antes de elegir modelo conviene decidir dónde va a estar, porque de eso depende todo lo demás.",
+    "parrafos": [
+      "Hay tres tipos de panel que se encuentran con frecuencia. Los rígidos de marco de aluminio son los que se montan en un tejado o en la estructura de una caseta, y ofrecen la mejor relación entre potencia y precio. Los flexibles y los plegables pesan poco y se adaptan a superficies curvas, como el techo de una furgoneta, aunque suelen ser menos eficientes y se degradan antes si se doblan a menudo.",
+      "La tensión de trabajo es lo que más confunde. Un panel de 18 V nominales no está pensado para cargar una batería de 12 V sin un regulador: el regulador baja la tensión y adapta la corriente al banco de baterías. Por eso el regulador MPPT es casi siempre la pieza que une los paneles con la batería, y no conviene conectar paneles directamente a la batería.",
+      "La orientación y la sombra importan más que la potencia nominal. Un panel orientado al sur, sin sombras de árboles ni de chimeneas, produce bastante más a lo largo del día que uno con la misma potencia mal colocado. En una furgoneta, donde el panel se mueve con el vehículo, conviene pensar también en la sombra de la propia caravana o del techo elevado.",
+      "Al montar paneles en un vehículo o en un tejado, el cableado y la sujeción pesan tanto como el panel. Los pasamuros estancos evitan filtraciones, y el cable solar debe soportar la intemperie y la luz ultravioleta durante años."
+    ],
+    "productos": ["panel-hpbc", "panel-plegable-impermeable", "panel-18v", "panel-pv"],
+    "enlaces": [
+      { "texto": "Calcula cuántos paneles necesitas", "href": "/calculadora" },
+      { "texto": "Esquema de instalación 12 V", "href": "/instalacion/12v" }
+    ]
+  },
+  {
+    "slug": "necesidades",
+    "titulo": "Cómo saber qué necesitas",
+    "intro": "Antes de comprar nada hay que medir lo que vas a consumir. Casi todos los errores de dimensionamiento vienen de no haberlo hecho.",
+    "parrafos": [
+      "El primer paso es hacer una lista de los aparatos que vas a usar y apuntar, para cada uno, su potencia y las horas al día que funciona. La potencia está en la placa del aparato, y las horas las conoces tú. Multiplicando una cosa por la otra obtienes la energía diaria en vatios-hora, que es la cifra que de verdad importa para la batería.",
+      "Después hay que separar lo que funciona en 12 V directamente de lo que necesita un inversor para funcionar a 230 V. Cada conversión tiene pérdidas, y en nuestros cálculos usamos un rendimiento del 88 % cuando el equipo consume de corriente alterna. Un equipo de 230 V gasta algo más de batería que el mismo consumo en 12 V.",
+      "La batería no se dimensiona por su capacidad nominal sino por la energía que puedes usar. Con una LiFePO4 consideramos una profundidad de descarga del 90 %, así que una batería de 100 Ah a 12 V tiene unos 1152 Wh utilizables, no 1280.",
+      "Por último, decide cuántos días quieres aguantar sin sol. En una caravana pequeña quizá te baste con uno o dos días de autonomía; en una vivienda con red eléctrica, un día de respaldo suele ser suficiente. La calculadora de la web hace estas cuentas con tus datos, y la página de autonomía de cada equipo muestra cuánto dura cada batería con sus horas de uso."
+    ],
+    "productos": [],
+    "enlaces": [
+      { "texto": "Calculadora por uso", "href": "/calculadora" },
+      { "texto": "Autonomía de cada equipo", "href": "/autonomia/nevera-compresor-12v" }
+    ]
+  },
+  {
+    "slug": "almacenamiento",
+    "titulo": "Almacenamiento: baterías",
+    "intro": "La batería guarda la energía que produces de día para usarla de noche o cuando no hay sol. Es el componente que más condiciona la autonomía de la instalación.",
+    "parrafos": [
+      "Las baterías de litio LiFePO4 son hoy la opción más habitual en instalaciones aisladas y en campers. Toleran muchos ciclos de carga y descarga y admiten descargas profundas mejor que las de plomo. Su BMS, el sistema de gestión que las protege de sobrecarga, descarga excesiva y temperaturas extremas, es lo que las hace seguras de usar sin supervisión constante.",
+      "Muchas baterías actuales incluyen Bluetooth para ver el estado de carga, la tensión y la temperatura desde el móvil. Es útil para saber cuánta energía te queda antes de encender un equipo de alto consumo, y para detectar a tiempo una celda que empieza a fallar.",
+      "Al elegir una batería, fíjate en tres datos: la tensión nominal (12, 24 o 48 V, que debe coincidir con el resto del sistema), la capacidad en amperios-hora y la corriente máxima que admite el BMS. Si conectas varias baterías en paralelo para aumentar la capacidad, deben ser del mismo modelo y tener la misma antigüedad.",
+      "Una batería de 100 Ah a 12 V almacena unos 1280 Wh nominales. Con el 90 % de profundidad de descarga que usamos en la web, son unos 1152 Wh utilizables. Si necesitas más, lo habitual es añadir una segunda batería en paralelo o pasar a un sistema de 24 V o 48 V."
+    ],
+    "productos": ["bateria-bt-bms100", "bateria-100ah-12v", "bateria-bt-100ah"],
+    "enlaces": [
+      { "texto": "Guía de baterías LFP", "href": "/baterias" },
+      { "texto": "Autonomía con baterías de 100 Ah y 200 Ah", "href": "/autonomia/nevera-compresor-12v" }
+    ]
+  },
+  {
+    "slug": "calefaccion",
+    "titulo": "Calefacción",
+    "intro": "Calentar una casa o una caravana consume mucha energía, y eso cambia por completo el dimensionamiento. Conviene saber qué se puede hacer con solar y qué no.",
+    "parrafos": [
+      "Los calefactores eléctricos convierten toda la energía en calor, y la potencia que consumen es alta. Un calefactor de uso doméstico puede superar con facilidad la potencia de un inversor pequeño y vaciar una batería de 100 Ah en pocas horas. Por eso, con una instalación solar aislada, la calefacción eléctrica sirve para periodos cortos o como apoyo, no como fuente principal.",
+      "Para reducir el consumo, es más eficaz aislar bien el espacio que aumentar la potencia de la instalación: una caravana o una caseta con buen aislamiento pierde mucho menos calor, y eso se nota en la factura de energía, o en las horas de batería.",
+      "La calefacción solar térmica, que calienta un fluido con colectores en el tejado, es una tecnología distinta de la fotovoltaica y se trata en la sección de agua caliente. En la tienda de Hestiat no hay colectores térmicos ni calefactores solares; si los necesitas, tu instalador puede indicarte alternativas que encajen con tu instalación.",
+      "Si quieres usar un calefactor eléctrico portátil desde una batería, mira primero su potencia máxima y el tiempo que puede funcionar a esa potencia. La cifra que decide si es viable es la energía consumida por hora de uso, no solo la potencia."
+    ],
+    "productos": ["calefactor-electrico"],
+    "enlaces": [
+      { "texto": "Cómo calcular el consumo diario", "href": "/soluciones/necesidades" },
+      { "texto": "Agua caliente solar", "href": "/soluciones/hidrotermal" }
+    ]
+  },
+  {
+    "slug": "hidrotermal",
+    "titulo": "Agua caliente solar (hidrotermal)",
+    "intro": "Hay dos formas de aprovechar el sol: convertirlo en electricidad con paneles fotovoltaicos, o calentar agua directamente con colectores térmicos. Este tema trata la segunda.",
+    "parrafos": [
+      "Un colector solar térmico absorbe la radiación y calienta un líquido que después transfiere su calor al agua del depósito. No produce electricidad, así que no necesita batería ni inversor, pero sí un depósito bien aislado y una instalación de tuberías.",
+      "En una caravana o en una excursión, la solución habitual es mucho más sencilla: una bolsa de ducha solar que se llena de agua y se deja al sol. Calienta el agua por radiación directa durante el día y sirve para lavarse sin depender de ninguna instalación.",
+      "Las bolsas de ducha solar son ideales para camping, para lavar el cuerpo o los pies tras la playa o el senderismo. Su capacidad es limitada, así que no sustituyen a un termo de vivienda. Antes de usarla, conviene dejarla al sol el tiempo suficiente para que el agua se caliente.",
+      "Si lo que buscas es agua caliente para una vivienda, la decisión depende del espacio disponible en el tejado y del consumo de agua. Un instalador puede calcular si compensa un colector térmico o un sistema híbrido. Esa instalación no la vendemos en la tienda."
+    ],
+    "productos": ["bolsa-ducha"],
+    "enlaces": [
+      { "texto": "Calefacción", "href": "/soluciones/calefaccion" },
+      { "texto": "Paneles solares", "href": "/soluciones/paneles-solares" }
+    ]
+  },
+  {
+    "slug": "aire-acondicionado",
+    "titulo": "Aire acondicionado",
+    "intro": "El aire acondicionado es uno de los consumos que más cuesta cubrir con solar aislado. Conviene decidirlo antes de dimensionar, no después.",
+    "parrafos": [
+      "Un equipo de aire acondicionado tiene un compresor que consume mucha potencia mientras enfría, y esa potencia es mucho mayor que la de un frigorífico o un router. Además, su consumo es continuo mientras funciona, así que las horas diarias pesan tanto como la potencia.",
+      "Los equipos portátiles son más fáciles de instalar que los split, pero no son más eficientes. En una instalación solar aislada, un portátil puede descargar una batería en poco tiempo si lo usas durante muchas horas. Antes de comprar uno, mira su potencia nominal y calcula cuántos vatios-hora consumiría en tus horas reales de uso.",
+      "Para dimensionar, aplica el mismo método que para cualquier otro aparato: potencia por horas al día, dividido entre la energía utilizable de la batería. Si el resultado es mayor que uno o dos días de autonomía, tendrás que añadir baterías o paneles, o limitar el uso del aire a las horas de más sol.",
+      "Los enfriadores de aire con humidificador consumen mucho menos que un equipo de compresor, aunque enfrían menos. Pueden ser una buena opción en climas secos o en una caravana pequeña, siempre que entiendas que no es lo mismo que un aire acondicionado."
+    ],
+    "productos": ["aire-portatil", "enfriador-aire"],
+    "enlaces": [
+      { "texto": "Calculadora por uso", "href": "/calculadora" },
+      { "texto": "Cómo saber qué necesitas", "href": "/soluciones/necesidades" }
+    ]
+  },
+  {
+    "slug": "domotica",
+    "titulo": "Domótica y control",
+    "intro": "Controlar la instalación y los aparatos desde el móvil ayuda a no quedarte sin batería y a ahorrar energía sin pensarlo.",
+    "parrafos": [
+      "La domótica en una instalación solar tiene dos partes. La primera es vigilar el sistema: el estado de la batería, la producción de los paneles y el consumo de cada circuito. La segunda es controlar los aparatos: encender y apagar luces, cargar un equipo a una hora concreta o desconectar lo que no se usa.",
+      "Muchos reguladores y baterías actuales se conectan al móvil por Bluetooth, y algunos inversores incluyen Wi-Fi para verlos desde cualquier lugar con conexión. Con eso puedes saber si el día de sol ha sido suficiente antes de encender la nevera o la bomba de agua.",
+      "Las cámaras Wi-Fi son útiles para vigilar una caseta, un jardín o una caravana aparcada. Consumen poca energía, pero no son despreciables en una instalación aislada: conviene tenerlo en cuenta al calcular la autonomía de la noche.",
+      "Las tiras de luz LED con control Bluetooth consumen muy poco y son una forma barata de iluminar un espacio con la energía solar. Su consumo, sumado al de todo lo demás, sí forma parte del cálculo de la instalación."
+    ],
+    "productos": ["wyze-cam", "icsee", "tira-led-bt"],
+    "enlaces": [
+      { "texto": "Nuevas tecnologías", "href": "/soluciones/nuevas-tecnologias" },
+      { "texto": "Conexión Wi-Fi e internet en ruta", "href": "/soluciones/conectividad" }
+    ]
+  },
+  {
+    "slug": "nuevas-tecnologias",
+    "titulo": "Nuevas tecnologías",
+    "intro": "Los reguladores, los inversores y las baterías de hoy llevan electrónica que permite supervisarlos y ajustarlos. Entender qué aporta cada una ayuda a no pagar por lo que no necesitas.",
+    "parrafos": [
+      "El regulador MPPT busca en cada momento el punto de máxima potencia de los paneles, y eso mejora la producción frente a los reguladores PWM, sobre todo cuando la tensión de los paneles es bastante más alta que la de la batería. Algunos modelos añaden pantalla y Bluetooth para ver la producción y cambiar la configuración sin tocar el equipo.",
+      "Los inversores con Wi-Fi permiten consultar la potencia, la batería y las alarmas desde una aplicación. Es útil en una vivienda con respaldo, donde quieres saber si la instalación está funcionando sin tener que subir al tejado.",
+      "Las baterías con Bluetooth muestran la tensión, la corriente, la temperatura y el estado del BMS. Una batería que comunica estos datos te avisa antes de que un problema se convierta en una avería.",
+      "Antes de pagar por una función, pregúntate si la vas a usar. Una aplicación que muestra el estado de la batería cada día es valiosa; una que no revisas nunca no aporta nada a la instalación."
+    ],
+    "productos": ["mppt-bt-usb", "regulador-bt-60v", "inversor-wifi-6000", "bateria-bt-100ah"],
+    "enlaces": [
+      { "texto": "Guía de baterías LFP", "href": "/baterias" },
+      { "texto": "Esquemas de instalación", "href": "/instalacion" }
+    ]
+  },
+  {
+    "slug": "conectividad",
+    "titulo": "Conexión Wi-Fi, 4G y Starlink",
+    "intro": "Tener internet en una caravana, una caseta o una vivienda rural cambia cómo se usa la instalación. Cada opción tiene un coste energético distinto.",
+    "parrafos": [
+      "La conexión habitual en ruta es un router con tarjeta SIM de datos móviles, que consume poca energía y se alimenta a 12 V. Su cobertura depende de la zona, así que conviene probar la señal antes de instalar una antena exterior.",
+      "Starlink es una antena de satélite que ofrece internet donde no llega la fibra ni el móvil. Necesita ver el cielo sin obstáculos y consume de forma continua mientras está encendida. En la web usamos un consumo orientativo de 55 W para la antena, y con esas horas la energía diaria es considerable en una instalación pequeña. La tienda de Hestiat no vende Starlink todavía: si la quieres, tendrás que comprarla por tu cuenta y dimensionar la batería con ella.",
+      "El Wi-Fi interior del vehículo o de la vivienda es el punto de unión entre el router y tus aparatos. Un router bien colocado y con buena antena da más cobertura que uno en un rincón, y es más barato que cualquier amplificador.",
+      "Si el consumo de la conexión te preocupa, mira las páginas de autonomía de la web: allí aparece cuánto dura cada batería con la antena de satélite encendida todo el día."
+    ],
+    "productos": [],
+    "enlaces": [
+      { "texto": "Autonomía con antena Starlink", "href": "/autonomia/antena-starlink" },
+      { "texto": "Domótica y control", "href": "/soluciones/domotica" }
+    ]
+  }
+]

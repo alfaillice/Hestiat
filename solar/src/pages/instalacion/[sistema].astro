@@ -40,6 +40,19 @@ const idsMaterial = [...new Set(Object.values(mapaSistema).flat())];
 
       <Esquema />
 
+      {idsMaterial.length > 0 && (
+        <>
+          <h2 class="titulo-bloque">Artículos de este esquema</h2>
+          <ul class="material-grid">
+            {idsMaterial.map((id) => (
+              <li><Producto id={id} /></li>
+            ))}
+          </ul>
+          <p class="material-nota">Solo aparecen los artículos que vendemos. Para el resto de componentes, confirma el modelo con tu instalador.</p>
+        </>
+      )}
+
+
       <h2 class="titulo-bloque">Componentes de este sistema</h2>
       <ul class="comp-grid">
         {s.componentes.map((c: { tipo: string; texto: string }) => (
@@ -52,18 +65,6 @@ const idsMaterial = [...new Set(Object.values(mapaSistema).flat())];
           </li>
         ))}
       </ul>
-
-      {idsMaterial.length > 0 && (
-        <>
-          <h2 class="titulo-bloque">Material en la tienda</h2>
-          <ul class="material-grid">
-            {idsMaterial.map((id) => (
-              <li><Producto id={id} /></li>
-            ))}
-          </ul>
-          <p class="material-nota">Solo aparecen los artículos que vendemos. Para el resto de componentes, confirma el modelo con tu instalador.</p>
-        </>
-      )}
 
       <div class="dos-col" style="margin-top:40px">
         <div class="bloque">

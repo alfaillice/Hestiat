@@ -1,0 +1,28 @@
+---
+import Base from "../../layouts/Base.astro";
+import secciones from "../../data/secciones.json";
+---
+<Base title="Soluciones de energía solar" description="Paneles, baterías, calefacción, agua caliente, aire acondicionado, domótica, nuevas tecnologías y conexión Wi-Fi o Starlink en instalaciones solares aisladas y de respaldo.">
+  <section class="sec">
+    <div class="wrap">
+      <header class="sec-head">
+        <h1>Soluciones</h1>
+        <p>Cada tecnología que puede formar parte de una instalación solar, con lo que aporta, lo que consume y los artículos que tenemos en la tienda.</p>
+      </header>
+      <ol class="guia-lista">
+        {secciones.map((s, i) => (
+          <li>
+            <a class="guia" href={`/soluciones/${s.slug}`}>
+              <span class="guia-n">{String(i + 1).padStart(2, "0")}</span>
+              <span class="guia-t">
+                <span class="guia-titulo">{s.titulo}</span>
+                <span class="guia-d">{s.intro}</span>
+              </span>
+              <span class="guia-leer">Leer</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</Base>

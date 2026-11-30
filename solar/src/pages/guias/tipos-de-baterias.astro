@@ -1,0 +1,50 @@
+---
+import Base from "../../layouts/Base.astro";
+import Producto from "../../components/Producto.astro";
+---
+<Base title="Tipos de baterías para energía solar: plomo, LiFePO4 y litio" description="Qué tipos de batería se usan en instalaciones solares aisladas y de respaldo, sus diferencias de precio, vida útil y mantenimiento, y cuál elegir según tu uso.">
+  <article class="sec">
+    <div class="wrap articulo">
+      <p class="m"><a href="/guias">Guías</a></p>
+      <h1>Tipos de baterías para energía solar</h1>
+      <p class="entradilla">Hay tres familias de baterías que se usan en instalaciones solares. Lo que cambia entre ellas no es solo el precio: también la vida útil, el peso y lo que tienes que vigilar.</p>
+
+      <h2>Baterías de plomo-ácido</h2>
+      <p>Son las de siempre: las de arranque del coche y las estacionarias de plomo. Sus variantes principales son la inundada (con electrolito líquido y tapones para rellenar agua destilada), la AGM (con el electrolito absorbido en fibra de vidrio, sin mantenimiento) y la de gel.</p>
+      <p>Su ventaja es el precio inicial más bajo. Su inconveniente es que no les sientan bien las descargas profundas: cada vez que se descargan mucho pierden vida útil, y por eso se dimensionan con una capacidad útil claramente menor que la nominal. Pesan más por cada vatio-hora almacenado.</p>
+
+      <h2>Baterías LiFePO4 (litio hierro fosfato)</h2>
+      <p>Son hoy la opción más habitual en campers, casetas y sistemas aislados. Toleran muchos más ciclos de carga y descarga que las de plomo, admiten descargas profundas con menos castigo y pesan bastante menos a igual energía.</p>
+      <p>Necesitan un sistema de gestión, el BMS, que las protege de sobrecarga, descarga excesiva y cortocircuito. También conviene saber que no se deben cargar por debajo de 0 °C sin protección: el BMS o el regulador suelen bloquear la carga a baja temperatura para evitar daños en las celdas. Muchas incluyen Bluetooth para ver su estado desde el móvil.</p>
+
+      <h2>Baterías de litio de otras químicas</h2>
+      <p>Las de litio níquel-manganeso-cobalto (NMC) tienen más densidad energética y se encuentran en muchos paquetes portátiles. Para una instalación fija, la LiFePO4 suele ser la elección más prudente por su estabilidad térmica y su vida útil con descargas frecuentes.</p>
+
+      <h2>Cómo elegir</h2>
+      <p>Para una instalación fija que se carga cada día, la LiFePO4 suele compensar su precio inicial frente al plomo. Si el uso es ocasional, con pocas cargas al año, la diferencia de precio pesa más y el plomo puede ser razonable. En todos los casos, fíjate en la tensión nominal (12, 24 o 48 V), que debe coincidir con el resto de la instalación, y en la corriente máxima que admite el BMS.</p>
+      <p>Si conectas varias baterías en paralelo para ganar capacidad, deben ser del mismo modelo y tener la misma antigüedad. Mezclar baterías nuevas y viejas hace que las más débiles trabajen de más.</p>
+
+      <h2>Baterías de la tienda</h2>
+      <p>Estas son las baterías LiFePO4 de 12 V y 100 Ah que vendemos en shop.hestiat.com. Antes de comprar, compara la energía útil que te interesa con el consumo diario que calculaste.</p>
+      <ul class="material-grid">
+        <li><Producto id="bateria-bt-bms100" /></li>
+        <li><Producto id="bateria-bt-100ah" /></li>
+        <li><Producto id="bateria-100ah-12v" /></li>
+      </ul>
+
+      <h2>Para seguir</h2>
+      <ul class="enlaces-errores">
+        <li><a href="/baterias">Guía de baterías LFP frente al resto</a></li>
+        <li><a href="/calculadora">Calcula cuánta batería necesitas</a></li>
+        <li><a href="/guias/tipos-de-paneles">Tipos de paneles solares</a></li>
+      </ul>
+
+      <p class="aviso-nota">Orientativo. Las cifras de vida útil dependen del fabricante y de cómo se use la batería. Confirma la elección con un instalador.</p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .enlaces-errores { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
+  .enlaces-errores a { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+</style>

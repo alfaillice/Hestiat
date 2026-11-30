@@ -1,0 +1,51 @@
+---
+import Base from "../../layouts/Base.astro";
+import Producto from "../../components/Producto.astro";
+---
+<Base title="Tipos de paneles solares: rígidos, flexibles y plegables" description="Qué diferencia hay entre paneles monocristalinos, policristalinos, flexibles y plegables, y cómo elegir según el tejado, el vehículo, la orientación y la sombra." >
+  <article class="sec">
+    <div class="wrap articulo">
+      <p class="m"><a href="/guias">Guías</a></p>
+      <h1>Tipos de paneles solares</h1>
+      <p class="entradilla">El tipo de panel importa menos que dónde y cómo lo montas. Aun así, cada tecnología responde a un uso distinto.</p>
+
+      <h2>Monocristalinos y policristalinos</h2>
+      <p>Los monocristalinos están hechos de un único cristal de silicio y, a igual superficie, suelen dar más potencia. Los policristalinos se fabrican con varios cristales y son algo menos eficientes, aunque con frecuencia más baratos. Para un tejado con poco espacio, el monocristalino es la opción natural.</p>
+
+      <h2>Paneles flexibles</h2>
+      <p>Los flexibles son finos y ligeros, y se pegan o se atornillan a superficies curvas, como el techo de una furgoneta. Son más cómodos de montar sobre un vehículo, pero se degradan antes si se doblan a menudo y, a igual potencia, ocupan más superficie. Conviene elegirlos cuando el peso y la forma del techo son el problema principal.</p>
+
+      <h2>Paneles plegables y portátiles</h2>
+      <p>Se doblan en dos o tres partes, traen soporte y se conectan con cable a una estación o a una batería. Son ideales para acampar, para una caseta temporal o para cargar un equipo sin instalar nada fijo. Su potencia de pico suele ser menor que la de un panel rígido, así que hay que contar con ello al calcular.</p>
+
+      <h2>Orientación e inclinación</h2>
+      <p>En el hemisferio norte, un panel orientado al sur recibe más radiación a lo largo del día. La inclinación óptima para producir más a lo largo del año suele acercarse a la latitud del lugar, aunque en un vehículo rara vez se puede elegir: un techo plano produce menos que un panel inclinado a la misma potencia. Un soporte ajustable compensa esa diferencia cuando estás parado.</p>
+
+      <h2>La sombra</h2>
+      <p>Una sombra pequeña sobre un panel puede reducir la producción de todo el conjunto, sobre todo si los paneles están conectados en serie. Antes de montar, mira qué obstáculos proyectan sombra a lo largo del día, incluidos los de la propia caravana o del tejado.</p>
+
+      <h2>Paneles de la tienda</h2>
+      <p>Estos son algunos de los paneles que vendemos en shop.hestiat.com. Los monocristalinos rígidos son para tejado o estructura fija; los flexibles y plegables, para vehículos y uso portátil.</p>
+      <ul class="material-grid">
+        <li><Producto id="panel-pv" /></li>
+        <li><Producto id="panel-18v" /></li>
+        <li><Producto id="panel-hpbc" /></li>
+        <li><Producto id="panel-plegable-impermeable" /></li>
+      </ul>
+
+      <h2>Para seguir</h2>
+      <ul class="enlaces-errores">
+        <li><a href="/soluciones/paneles-solares">Paneles solares: guía completa</a></li>
+        <li><a href="/guias/tipos-de-baterias">Tipos de baterías</a></li>
+        <li><a href="/calculadora">Calcula cuántos paneles necesitas</a></li>
+      </ul>
+
+      <p class="aviso-nota">Orientativo. La producción real depende de la latitud, la estación, la sombra y la temperatura. Confirma la instalación con un instalador autorizado.</p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .enlaces-errores { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
+  .enlaces-errores a { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+</style>
